@@ -1,0 +1,45 @@
+third 310 orbit 24 completions 0
+third 311 orbit 24 completions 0
+third 312 orbit 1344 completions 13574
+third 389 orbit 112 completions 26040
+exact 1511424 orbit mass 1511424 inequivalent 37
+first fibers 487 maximum other directions 12
+second size 14 projected 1800 tested 57600 passed 1800 maximum rejected 191
+second size 13 projected 8400 tested 268800 passed 8400 maximum rejected 190
+{
+  "capacities": {
+    "44": 15,
+    "46": 60,
+    "48": 45,
+    "50": 120
+  },
+  "conflicts": {
+    "29": 27420,
+    "35": 360
+  },
+  "intersections": {
+    "0": 3300,
+    "1": 39840,
+    "2": 185880,
+    "3": 325740,
+    "4": 332430,
+    "5": 220020,
+    "6": 97260,
+    "7": 23160,
+    "8": 3600,
+    "9": 1260
+  },
+  "min_union": 49,
+  "outsiders": {
+    "92": 15,
+    "108": 15,
+    "110": 30,
+    "118": 60,
+    "120": 120
+  },
+  "second_fibers_at_one": 8,
+  "survivors": 240
+}
+boundary 228 outside 65308 inserted 1 deleted 29 transformed 60 rejected 5
+neighbors29 57600 neighbors35 7680 repairs 230400 clean 8192 invalid 3
+All checks passed
